@@ -1,5 +1,8 @@
 # 📝 Fullstack Todo App
 
+## 🔗 Repository
+https://github.com/Renata11111-afk/test_project
+
 ## 🚀 Overview
 
 This is a simple fullstack Todo application built with:
@@ -28,7 +31,7 @@ The app allows users to:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/fullstack-todo-app.git
+git clone https://github.com/Renata11111-afk/test_project.git
 cd fullstack-todo-app
 ```
 
